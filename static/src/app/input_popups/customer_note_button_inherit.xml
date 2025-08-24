@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <t t-name="hubxpert_pos_custom.SalespersonButton" t-inherit="point_of_sale.OrderlineNoteButton" t-inherit-mode="extension">
+        <xpath expr="//button" position="after">
+            <button class="btn btn-info ms-2" t-on-click="openSalespersonPopup">
+                <i class="fa fa-user"></i> Salesperson
+            </button>
+        </xpath>
+    </t>
+
+</odoo>
